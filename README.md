@@ -1,3 +1,8 @@
-# Namaste jewelry store, design demo
+# namaste - jewelry store design demo (v4)
 
-Static design demo for private client review. Not a live store. No payments or orders. Photos are from @namaste.eg on Instagram and are placeholders until the originals arrive. Prices, reviews and the WhatsApp number (201000000000) are samples. Version 3.
+Static export of the design demo. Open index.html over any static host.
+
+- Design preview only, not a live store. No payments, no orders.
+- Photos are the client's own Instagram photos (@namaste.eg), to be replaced with her originals.
+- Prices, reviews and the WhatsApp order number (201000000000) are samples.
+- EN + AR (RTL) via the language button, top right.
