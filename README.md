@@ -1,4 +1,4 @@
-# namaste - jewelry store design demo (v4)
+# namaste - jewelry store design demo (v5)
 
 Static export of the design demo. Open index.html over any static host.
 
